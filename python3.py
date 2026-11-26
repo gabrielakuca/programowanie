@@ -25,9 +25,14 @@
 #         print(i)
 
 #zad4
-# n=int(input("podaj liczbe"))
+n=int(input("podaj liczbe"))
 # for i in range(1,n+1):
 #     print(i*"#")
+#zad4_pętle
+# for i in range(1,n+1):
+#     for j in range(i):
+#         print("#",end="")
+#     print()
 
 #zad5
 # n=int(input("podaj liczbe"))
@@ -62,21 +67,21 @@
 # print(suma)
 
 #zad8
-n=int(input("podaj liczbe"))
-poprawne = 0
-for i in range(1,n+1):
-    kwadrat=int(input("podaj kwadrat " + str(i)))
-    liczba_prob = 0
-    while liczba_prob!=3:
-        print(liczba_prob)
-        if kwadrat == i*i:
-            print("poprawna odpowiedz")
-            poprawne+=1
-            break
-        else:
-            print("niepoprawna odpowiedz")
-            kwadrat=int(input("podaj kwadrat " + str(i)))
-            liczba_prob += 1
-print(f"Poprawne odp: {poprawne}")
+# n=int(input("podaj liczbe"))
+# poprawne = 0
+# for i in range(1,n+1):
+#     kwadrat=int(input("podaj kwadrat " + str(i)))
+#     liczba_prob = 0
+#     while liczba_prob!=3:
+#         print(liczba_prob)
+#         if kwadrat == i*i:
+#             print("poprawna odpowiedz")
+#             poprawne+=1
+#             break
+#         else:
+#             print("niepoprawna odpowiedz")
+#             kwadrat=int(input("podaj kwadrat " + str(i)))
+#             liczba_prob += 1
+# print(f"Poprawne odp: {poprawne}")
             
     
