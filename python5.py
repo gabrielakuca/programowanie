@@ -66,4 +66,37 @@
 
 # #zad_3
 # def przywitaj(imie):
-#     return 
+#     return f'Czesc, {imie}'
+# print(przywitaj("Ada"))
+# print(przywitaj("Jan"))
+
+#zad_4
+# def kwadrat(liczba):
+#      return liczba*liczba
+# n = int(input("podaj liczbe"))
+# print(kwadrat(n))
+
+#zad_5
+# def czy_parzysta(liczba):
+#      if liczba%2==0:
+#           return True
+#      else:
+#           return False
+# n = int(input("Podaj liczba: "))
+# print(czy_parzysta(n))
+
+#zad_6
+# def suma_liczb(lista):
+#      suma = 0
+#      if len(lista)==0:
+#           return 0
+#      else:
+#           for i in range(len(lista)):
+#                suma += lista[i]
+#           return suma
+# n = int(input("podaj liczbe: "))
+# liczby = []
+# for i in range(n):
+#      m = int(input("podaj liczbe do listy: "))
+#      liczby.append(m)
+# print(suma_liczb(liczby))
