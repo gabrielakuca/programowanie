@@ -100,3 +100,72 @@
 #      m = int(input("podaj liczbe do listy: "))
 #      liczby.append(m)
 # print(suma_liczb(liczby))
+
+#zad_7
+# def dodatnie_liczby(lista):
+#     dodatnie = []
+#     if len(lista)==0:
+#         return 0
+#     for i in range(len(lista)):
+#         if lista[i]>0:
+#             dodatnie.append(lista[i])
+#     return dodatnie
+
+# lista1 = [-2,4,0,4,7]
+# print(dodatnie_liczby(lista1))
+# lista2=[]
+# print(dodatnie_liczby(lista2))
+
+#zad_8
+# def wczytaj_wynik(wynik):
+#     wynik = int(input("podaj wynik: "))
+#     while wynik<0 or wynik>100:
+#         print("niepoprawny wynik")
+#         wynik = int(input("podaj wynik: "))
+#     return wynik
+
+
+# m = int(input("podaj liczbe"))
+# wyniki =[]
+# for i in range(m):
+#     wyniki.append(wczytaj_wynik(i))
+# print(wyniki)
+
+#zad_9
+# def wczytaj_wynik(wynik):
+#     wynik = int(input("podaj wynik: "))
+#     while wynik<0 or wynik>100:
+#         print("niepoprawny wynik")
+#         wynik = int(input("podaj wynik: "))
+#     return wynik
+
+# def suma_liczb(lista):
+#      suma = 0
+#      if len(lista)==0:
+#           return 0
+#      else:
+#           for i in range(len(lista)):
+#                suma += lista[i]
+#           return suma
+
+# def srednia(wyniki):
+#      if len(wyniki)>0:
+#           return suma_liczb(wyniki)/len(wyniki)
+#      else: 
+#           return 0
+
+# def liczba_zaliczeń(wyniki):
+#     result = 0
+#     for i in range(len(wyniki)):
+#         if wyniki[i]>=50:
+#             result += 1
+#     return result
+    
+     
+# m = int(input("podaj liczbe"))
+# wyniki1 =[]
+# for i in range(m):
+#     wyniki1.append(wczytaj_wynik(i))
+# print(f"wyniki: {wyniki1}")
+# print(f"średnia: {srednia(wyniki1)}")
+# print(f"zaliczone: {liczba_zaliczeń(wyniki1)}")
